@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-pixelify: var(--font-pixelify);
+}
+
+@theme {
+  --font-sans: var(--font-poppins), sans-serif;
+  --font-poppins: var(--font-poppins), sans-serif;
+}
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+  --dark_brown: #623E3E;
+}
+
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #231719;
+    --foreground: #ededed;
+    --dark_brown: #231719;
+  }
+}
+
+
+
+.bg-dark-brown {
+  background-color: var(--dark_brown);
+}
+
+.character-jump {
+  animation: jump 1.8s ease-in-out infinite;
+}
+
+.character-sprite {
+  width: 96px;
+  height: 96px;
+
+  background-image: url("/AnimationSheet_Character.png");
+  background-size: 768px 864px;
+  background-position: 0 0;
+  background-repeat: no-repeat;
+
+  image-rendering: pixelated;
+}
+
+@keyframes jump {
+  0%, 100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-15px);
+  }
+}
