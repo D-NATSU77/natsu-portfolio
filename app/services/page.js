@@ -1,17 +1,32 @@
+"use client"
 import React from 'react'
+import { useEffect } from 'react'
+import { toast } from 'react-toastify'
 
 const services = () => {
+      useEffect(() => {
+                toast.dismiss()
+                const timer = setTimeout(() => {
+                       toast("🛠️ Let's Build Something!")
+                   }, 3000);
+       
+                   return () => {
+                       clearTimeout(timer);
+                       toast.dismiss()
+                   }
+               }, [])
+
     return (
-        <div className="h-auto bg-[#18232b] text-[#243b46] text-shadow-2xs text-shadow-[#fffbe4] font-pixelify">
-            <div className=" w-[60vw] mx-auto my-5 flex flex-col items-center  border-white rounded-xl mb-6">
-                <div className="text-3xl mb-2 font-semibold">SERVICES</div>
+        <div className="h-auto bg-[#18232b] text-[#243b46] text-shadow-2xs text-shadow-[#fffbe4] font-pixelify flex-1">
+            <div className=" md:w-[60vw] w-[80vw] mx-auto my-5 flex flex-col items-center  border-white rounded-xl mb-6">
+                <div className="text-3xl mb-2 text-center font-semibold">SERVICES</div>
                 <div className="character-jump">
                     <div className="character-sprite"></div>
                 </div>
-                <div className="text-3xl mt-2 font-semibold">Work I Can Do For The Employer<span className="text-[#935656] text-shadow-[#fffbe4] text-shadow-2xs"></span></div>
+                <div className="text-3xl mt-2 text-center font-semibold">Work I Can Do For The Employer<span className="text-[#935656] text-shadow-[#fffbe4] text-shadow-2xs"></span></div>
             </div>
 
-            <div className=' grid md:grid-cols-2 grid-cols-1 gap-3 gap-y-3.5 p-2 w-[64%] h-auto mx-auto mb-6'>
+            <div className=' grid md:grid-cols-2 grid-cols-1 gap-3 gap-y-3.5 p-2 md:w-[68%] sm:w-[72%] w-[80%] h-auto mx-auto mb-6'>
 
                 <div className="bg-[#243b46] hover:bg-[#354e5a] text-shadow-none text-[#fffbe4] p-2 overflow-hidden rounded-xl w-full flex flex-col gap-4 h-auto border border-[#b58c72] duration-100 transition-all ease-out hover:scale-[1.03] hover:shadow-xl cursor-pointer">
                     <img src="monitor.svg" alt="monitor-icon" width={36} />
@@ -44,7 +59,7 @@ const services = () => {
 
             </div>
 
-            <button type="button" className="text-shadow-black text-shadow-2xs text-heading mt-4 bg-[#935656] box-border border border-[#fffbe4] hover:bg-[#623e3e] focus:ring-2 focus:ring-neutral-tertiary font-semibold leading-5 rounded-xl text-sm px-4 py-2.5 focus:outline-none flex items-center hover:translate-0.5 cursor-pointer mx-auto gap-1 mb-10"> <span>Scroll Down</span><img src="down.svg" alt="down_arrow" /></button>
+            
         </div>
     )
 }
