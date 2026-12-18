@@ -8,7 +8,7 @@ const skills = () => {
             toast.dismiss()
             const timer = setTimeout(() => {
                    toast("💻 Learning Never Stops!")
-               }, 3000);
+               }, 1000);
    
                return () => {
                    clearTimeout(timer);

@@ -8,7 +8,7 @@ const services = () => {
                 toast.dismiss()
                 const timer = setTimeout(() => {
                        toast("🛠️ Let's Build Something!")
-                   }, 3000);
+                   }, 1000);
        
                    return () => {
                        clearTimeout(timer);

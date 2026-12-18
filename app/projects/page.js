@@ -8,7 +8,7 @@ const projects = () => {
          toast.dismiss()
          const timer = setTimeout(() => {
                 toast("💼 Do Visit All Featured Website!")
-            }, 3000);
+            }, 1000);
 
             return () => {
                 clearTimeout(timer);

@@ -9,7 +9,7 @@ const Contact = () => {
         toast.dismiss()
         const timer = setTimeout(() => {
             toast("🗨️ Open To Discussion!")
-        }, 3000);
+        }, 1000);
 
         return () => {
             clearTimeout(timer);
