@@ -17,7 +17,7 @@ const projects = () => {
         }, [])
 
   return (
-     <div className="h-[87vh] bg-[#29231f] text-[#d2a77d] text-shadow-2xs text-shadow-[#fffbe4] font-pixelify flex-1">
+     <div className="h-[87vh] bg-[#29231f] text-[#d2a77d] text-shadow-2xs text-shadow-[#fffbe4] font-pixelify flex-1 ">
             <div className=" w-[66vw]  mx-auto my-5 flex flex-col items-center  border-white rounded-xl mb-6">
                 <div className="text-3xl mb-2 font-semibold">PROJECTS</div>
                 <div className="character-jump">
@@ -26,7 +26,7 @@ const projects = () => {
                 <div className="text-3xl mt-2 font-semibold w-full text-center text-[#a98263] ">Websites I Built And Designed<span className="text-[#935656] text-shadow-[#fffbe4] text-shadow-2xs"></span></div>
             </div>
 
-            <div className='w-[96%] bg-[#3a3029] h-[50vh] mx-auto rounded-xl border border-[#594638] hover:bg-[#493b30] p-3'>
+            <div className='w-[96%] bg-[#3a3029] h-[50vh] mx-auto rounded-xl border border-[#594638] hover:bg-[#493b30] p-3 mb-6'>
                 <h2 className='font-sans text-xl  text-shadow-2xs text-shadow-[#000000]'>PROJECTS ARE COMING SOON...</h2>
             <div className=' grid  grid-cols-1 gap-3 gap-y-3.5 p-2 w-[64%] h-auto mx-auto mb-6'>
 

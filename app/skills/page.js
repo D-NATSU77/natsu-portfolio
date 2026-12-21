@@ -79,7 +79,7 @@ const skills = () => {
                             mask: "url(/database.svg) no-repeat center / contain",
                         }}
                     />
-                    <h5 className=" text-2xl font-semibold font-poppins">Backend Development</h5>
+                    <h5 className=" text-2xl font-semibold font-poppins">Database Management</h5>
                     <div className=' w-[90%] h-auto items-center p-1 flex flex-wrap text-[#b7b99d] mx-auto gap-3'>
                         <div className='bg-[#fffbe4] w-fit px-2 py-1.5 border border-[#4b5844] rounded xl flex gap-1 text-xl items-center justify-center text-shadow-2xs text-shadow-[#000000]'><img src="/skillset/mongodb.svg" alt="mongodb-icon" width={27} /><span>MONGODB</span></div>
                         <div className='bg-[#fffbe4] w-fit px-2 py-1.5 border border-[#4b5844] rounded xl flex gap-1 text-xl items-center justify-center text-shadow-2xs text-shadow-[#000000]'><img src="/skillset/mongoose.svg" alt="mongoose-icon" width={27} /><span>MONGOOSE</span></div>
